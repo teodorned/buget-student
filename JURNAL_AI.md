@@ -15,10 +15,10 @@
 - **Ce am învățat:** Să verific planul înainte să încep și să păstrez tichetele cât mai mici.
 
 ### Issue #2 – Scheletul UI (`index.html` și `style.css`)
-- **Unealtă:** 
-- **Ce a mers bine:** 
-- **Ce a greșit AI-ul / Ce am corectat:** 
-- **Ce am învățat:** 
+- **Unealtă:** Gemini + GitHub Copilot (Vs Code) 
+- **Ce a mers bine:** design modern, responsive pe 3 dimensiuni de ecran, din prima
+- **Ce a greșit AI-ul / Ce am corectat:** Analiza lunara avea un grafic dificil, incomod, greu de citit.
+- **Ce am învățat:** Am invatat cum sa verific un site pe diferite dimensiuni, direct de pe laptop si niste structuri de baza in HTML/CSS.
 
 ---
 
