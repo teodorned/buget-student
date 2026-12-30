@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bugetul de Student</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="app-header">
+      <a class="brand" href="#" aria-label="Bugetul de Student - pagina principală">
+        <span class="brand-mark" aria-hidden="true">B</span>
+        <span>Bugetul de Student</span>
+      </a>
+      <p class="month-label">Decembrie 2026</p>
+    </header>
+
+    <main class="dashboard">
+      <section class="welcome" aria-labelledby="welcome-title">
+        <div>
+          <p class="eyebrow">Tablou de control</p>
+          <h1 id="welcome-title">Bună, studentule! 👋</h1>
+        </div>
+        <div class="saved-banner" aria-label="Bani economisiți luna aceasta">
+          <span>Economisit luna aceasta</span>
+          <strong>147 lei</strong>
+        </div>
+      </section>
+
+      <section class="summary-grid" aria-label="Sumar buget">
+        <article class="summary-card">
+          <span class="summary-icon summary-icon--blue" aria-hidden="true">↑</span>
+          <div>
+            <p>Venit lunar</p>
+            <strong>1.800 lei</strong>
+          </div>
+        </article>
+        <article class="summary-card">
+          <span class="summary-icon summary-icon--red" aria-hidden="true">↓</span>
+          <div>
+            <p>Cheltuieli</p>
+            <strong>1.236 lei</strong>
+          </div>
+        </article>
+        <article class="summary-card">
+          <span class="summary-icon summary-icon--green" aria-hidden="true">✓</span>
+          <div>
+            <p>Disponibil</p>
+            <strong>564 lei</strong>
+          </div>
+        </article>
+        <article class="summary-card">
+          <span class="summary-icon summary-icon--orange" aria-hidden="true">!</span>
+          <div>
+            <p>Pe vicii</p>
+            <strong>186 lei</strong>
+          </div>
+        </article>
+      </section>
+
+      <section class="main-grid">
+        <article class="panel transaction-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Intrare rapidă</p>
+              <h2>Adaugă o tranzacție</h2>
+            </div>
+          </div>
+
+          <form class="transaction-form">
+            <fieldset class="type-selector">
+              <legend>Tip tranzacție</legend>
+              <div class="type-options">
+                <label class="type-option">
+                  <input type="radio" name="transaction-type" value="necessary" checked>
+                  <span><b aria-hidden="true">✓</b>Necesar</span>
+                </label>
+                <label class="type-option">
+                  <input type="radio" name="transaction-type" value="vice">
+                  <span><b aria-hidden="true">!</b>Viciu</span>
+                </label>
+                <label class="type-option">
+                  <input type="radio" name="transaction-type" value="saved">
+                  <span><b aria-hidden="true">★</b>Economisit</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="form-grid">
+              <label class="field">
+                <span>Sumă</span>
+                <span class="input-with-suffix">
+                  <input type="text" inputmode="decimal" placeholder="0,00">
+                  <b>lei</b>
+                </span>
+              </label>
+              <label class="field">
+                <span>Categorie</span>
+                <select>
+                  <option>Alege categoria</option>
+                  <option>Mâncare</option>
+                  <option>Transport</option>
+                  <option>Distracție</option>
+                  <option>Studii</option>
+                  <option>Locuință</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>Dată</span>
+                <input type="date" value="2026-12-30">
+              </label>
+              <label class="field field--full">
+                <span>Notiță</span>
+                <input type="text" placeholder="De exemplu: cafea cu colegii">
+              </label>
+            </div>
+            <button class="primary-button" type="button">Adaugă tranzacția</button>
+          </form>
+        </article>
+
+        <aside class="panel converter-panel" aria-labelledby="converter-title">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Convertor gamificat</p>
+              <h2 id="converter-title">Ce ai economisit?</h2>
+            </div>
+            <span class="trophy" aria-hidden="true">🏆</span>
+          </div>
+
+          <div class="converter-value">
+            <strong>147 lei</strong>
+            <span>în acest an</span>
+          </div>
+          <div class="conversion-list">
+            <div class="conversion-item">
+              <span class="conversion-icon" aria-hidden="true">🍽️</span>
+              <div>
+                <strong>8,2</strong>
+                <span>mese la cantină</span>
+              </div>
+            </div>
+            <div class="conversion-item">
+              <span class="conversion-icon" aria-hidden="true">☕</span>
+              <div>
+                <strong>12,2</strong>
+                <span>cafele</span>
+              </div>
+            </div>
+            <div class="conversion-item">
+              <span class="conversion-icon" aria-hidden="true">🌯</span>
+              <div>
+                <strong>4,6</strong>
+                <span>shaorma</span>
+              </div>
+            </div>
+          </div>
+          <div class="goal">
+            <div class="goal-heading">
+              <span>Obiectiv lunar</span>
+              <strong>147 / 200 lei</strong>
+            </div>
+            <div class="progress-track" role="progressbar" aria-label="Obiectiv lunar" aria-valuemin="0" aria-valuemax="200" aria-valuenow="147">
+              <div class="progress-fill"></div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="bottom-grid">
+        <article class="panel transactions-panel">
+          <div class="panel-heading panel-heading--transactions">
+            <div>
+              <p class="eyebrow">Istoric</p>
+              <h2>Tranzacții recente</h2>
+            </div>
+            <button class="text-button" type="button">Vezi toate</button>
+          </div>
+
+          <div class="transaction-list">
+            <div class="transaction-row">
+              <span class="category-icon category-icon--green" aria-hidden="true">★</span>
+              <div class="transaction-details">
+                <strong>Am evitat livrarea</strong>
+                <span>30 dec · Economisit</span>
+              </div>
+              <strong class="amount amount--positive">+32 lei</strong>
+            </div>
+            <div class="transaction-row">
+              <span class="category-icon category-icon--orange" aria-hidden="true">!</span>
+              <div class="transaction-details">
+                <strong>Cafenea cu prietenii</strong>
+                <span>29 dec · Viciu</span>
+              </div>
+              <strong class="amount amount--negative">−24 lei</strong>
+            </div>
+            <div class="transaction-row">
+              <span class="category-icon category-icon--blue" aria-hidden="true">B</span>
+              <div class="transaction-details">
+                <strong>Abonament transport</strong>
+                <span>28 dec · Necesar</span>
+              </div>
+              <strong class="amount amount--negative">−90 lei</strong>
+            </div>
+            <div class="transaction-row">
+              <span class="category-icon category-icon--purple" aria-hidden="true">≡</span>
+              <div class="transaction-details">
+                <strong>Cărți pentru seminar</strong>
+                <span>27 dec · Studii</span>
+              </div>
+              <strong class="amount amount--negative">−68 lei</strong>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel charts-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Analiză lunară</p>
+              <h2>Necesare vs. vicii</h2>
+            </div>
+          </div>
+
+          <div class="monthly-analysis" role="img" aria-label="Compararea cheltuielilor lunare: necesare 1.050 lei, vicii 186 lei și economii 147 lei">
+            <div class="analysis-row">
+              <div class="analysis-label">
+                <span><i class="legend-dot legend-dot--necessary"></i>Necesare</span>
+                <strong>1.050 lei</strong>
+              </div>
+              <div class="analysis-track"><span class="analysis-fill analysis-fill--necessary"></span></div>
+            </div>
+            <div class="analysis-row">
+              <div class="analysis-label">
+                <span><i class="legend-dot legend-dot--vice"></i>Vicii</span>
+                <strong>186 lei</strong>
+              </div>
+              <div class="analysis-track"><span class="analysis-fill analysis-fill--vice"></span></div>
+            </div>
+            <div class="analysis-row">
+              <div class="analysis-label">
+                <span><i class="legend-dot legend-dot--saved"></i>Economisit</span>
+                <strong>147 lei</strong>
+              </div>
+              <div class="analysis-track"><span class="analysis-fill analysis-fill--saved"></span></div>
+            </div>
+          </div>
+          <p class="analysis-note">Viciile reprezintă 15% din cheltuielile lunare.</p>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
